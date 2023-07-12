@@ -12,7 +12,7 @@ router-path,클래스명,아이콘명: kebab-case
 
 # Commit Convention
 
-feat: 새로운 기능 추가
+add: 새로운 기능 추가
 
 fix : 버그 수정
 
